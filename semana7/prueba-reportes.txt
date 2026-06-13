@@ -1,0 +1,20 @@
+Al consultar GET /reportes, el servidor responde con un arreglo en formato JSON que contiene todos los reportes registrados hasta el momento.
+
+Cada reporte incluye su id, tipo y descripcion, tal como fueron enviados mediante POST.
+
+Ejemplo de respuesta obtenida:
+
+[
+  {
+    "id": 1,
+    "tipo": "Infraestructura",
+    "descripcion": "Daño en alumbrado público"
+  },
+  {
+    "id": 2,
+    "tipo": "Ambiente",
+    "descripcion": "Acumulación de residuos en una zona comunitaria"
+  }
+]
+
+Esto confirma que los datos se almacenan correctamente en memoria mientras el servidor está en ejecución.
